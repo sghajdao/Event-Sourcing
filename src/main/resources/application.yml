@@ -1,0 +1,22 @@
+spring:
+    datasource:
+        url: jdbc:postgresql://localhost:5432/postgres?currentSchema=events
+        username: saad
+        password: saad2000
+        driver-class-name: org.postgresql.Driver
+    jpa:
+        hibernate:
+            ddl-auto: none
+        show-sql: true
+        properties:
+            hibernate:
+                # format_sql: false
+        database: postgresql
+        database-platform: org.hibernate.dialect.PostgreSQLDialect
+    profiles:
+        active: dev
+axon:
+    serializer:
+        events: jackson
+        messages: xstream
+        general: jackson
